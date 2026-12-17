@@ -1,0 +1,9 @@
+{
+  "earthPresentation": "hologram",
+  "primaryColor": "#1CBAFF",
+  "mapStyle": "smooth-glass",
+  "mapWave": "none",
+  "mapView": "3d",
+  "quality": "balanced",
+  "initialMode": "china"
+}
